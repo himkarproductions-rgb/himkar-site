@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Himkar Productions</title>
+<meta name="claude:search" content="A cinematic multi-page website for an Indian creative and production house: full-screen showreel hero, editorial services, film portfolio with an immersive player, vertical ad and photography grids, performance and UGC content, a D2C solution and founding member plan, and a working enquiry form. Black and warm-white palette that shifts between dark and light sections, with large expanded type, like a premium production company site.">
+<meta name="description" content="Himkar Productions is a full-service creative and production house in Gurgaon. Brand films, commercials, product and fashion photography, UGC and performance ads, D2C launches and websites — from the first idea to the ad that sells.">
+<link rel="canonical" href="https://himkarproductions.com/">
+<meta name="theme-color" content="#0A0A09">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Himkar Productions">
+<meta property="og:url" content="https://himkarproductions.com/">
+<meta property="og:title" content="Himkar Productions — From the first idea to the ad that sells">
+<meta property="og:description" content="Brand films, commercials, photography, performance and UGC content, and D2C launches for brands across India.">
+<meta property="og:image" content="https://himkarproductions.com/images/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://himkarproductions.com/images/og.jpg">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Newsreader:ital,opsz,wght@1,6..72,300..400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/showreel-poster.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Himkar Productions","url":"https://himkarproductions.com/","logo":"https://himkarproductions.com/images/apple-touch-icon.png","email":"info@himkarproductions.com","foundingDate":"2019","address":{"@type":"PostalAddress","addressLocality":"Gurugram","addressRegion":"Haryana","addressCountry":"IN"},"sameAs":["https://www.instagram.com/himkarproductions/","https://www.youtube.com/@himkarproductions"]}</script>
+<style>
+/* VOICE: a serious production house — confident, few words, the work leads.
+   IDEA: a screening room. The canvas is black; when the lights come up (light sections) the whole page shifts to warm paper, then fades back to the screen.
+   PICTURE: full-screen showreel, full-bleed films, real stills from the showreel, 9:16 ad grid, photo grids.
+   COLOUR/TYPE: black #0A0A09 and warm paper #F2EEE7, nothing else. Archivo expanded 800 for display, Archivo for text, Newsreader italic as the one accent voice.
+   LAYOUT: hash-routed pages, full-bleed bands, one strict left edge, editorial rows instead of cards. */
+:root{color-scheme:dark;--bk:#0A0A09;--pp:#F2EEE7;--bg:#0A0A09;--fg:#F2EEE7;--mut:rgba(242,238,231,.6);--ln:rgba(242,238,231,.14);--card:#141311;--logo:none;--e:cubic-bezier(.2,.7,.1,1)}
+html.lt{--bg:#F2EEE7;--fg:#141210;--mut:rgba(20,18,16,.62);--ln:rgba(20,18,16,.16);--card:#E7E1D7;--logo:invert(1) brightness(.25)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;transition:background-color .7s var(--e),color .7s var(--e)}
+a{color:inherit}img,video{display:block;max-width:100%}button{font:inherit;color:inherit}
+.w{max-width:1440px;margin:0 auto;padding-inline:max(5vw,20px)}
+.x{font-weight:800;font-variation-settings:"wdth" 125;letter-spacing:-.02em;line-height:.9}
+.it{font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:300;letter-spacing:0}
+.lab{font-size:14px;color:var(--mut);letter-spacing:.01em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:99px;border:1px solid currentColor;text-decoration:none;font-size:15px;font-weight:500;cursor:pointer;background:none;transition:background .35s,color .35s,border-color .35s,transform .35s var(--e);white-space:nowrap}
+.btn.f{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.btn:hover{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.btn.f:hover{background:transparent;color:var(--fg)}
+.on-img .btn{color:#fff}.on-img .btn.f{background:#F2EEE7;color:#0A0A09;border-color:#F2EEE7}.on-img .btn:hover{background:#F2EEE7;color:#0A0A09}
+.btn.wa{gap:8px}
+:focus-visible{outline:2px solid #C9A46A;outline-offset:3px}
+.page{display:none}.page.on{display:block}
+.rv{opacity:0;transform:translateY(30px);transition:opacity 1s var(--e),transform 1s var(--e)}.rv.in{opacity:1;transform:none}
+.up{clip-path:inset(0 0 100% 0);transform:translateY(40px);transition:clip-path 1.2s var(--e),transform 1.2s var(--e)}.up.in{clip-path:inset(-10% -5% -25% -5%);transform:none}
+.band{padding-block:clamp(90px,14vh,170px)}
+.h1{font-size:clamp(56px,11vw,190px);margin:0}
+.h2{font-size:clamp(42px,7vw,120px);margin:0}
+.h3{font-size:clamp(32px,4.4vw,68px);margin:0}
+.kick{display:block;margin-bottom:18px}
+.lead{font-size:clamp(19px,1.7vw,24px);line-height:1.4;max-width:34em;color:var(--mut);margin:26px 0 0}
+.note{font-size:13px;color:var(--mut);margin:18px 0 0}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+body::after{content:"";position:fixed;inset:-50%;pointer-events:none;z-index:95;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1s steps(6) infinite}
+@keyframes grain{0%,100%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.up{opacity:1;transform:none;clip-path:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<style>
+.skip{position:absolute;left:-999px;top:10px;z-index:200;background:var(--pp);color:var(--bk);padding:10px 16px;border-radius:6px}.skip:focus{left:10px}
+header.nav{position:fixed;inset:0 0 auto 0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px max(5vw,20px);color:#F2EEE7;transition:background .5s,color .5s,padding .5s,transform .5s var(--e)}
+header.nav.solid{background:color-mix(in srgb,var(--bg) 88%,transparent);color:var(--fg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding-block:12px}
+header.nav.hide{transform:translateY(-100%)}
+.logo{display:flex;align-items:center;text-decoration:none;min-height:44px;font-weight:800;font-variation-settings:"wdth" 125;font-size:18px;letter-spacing:.03em;white-space:nowrap}
+.logo span{font-weight:400;font-variation-settings:"wdth" 100;margin-left:6px;letter-spacing:.02em}
+.menu{display:flex;align-items:center;gap:28px}
+.menu a{text-decoration:none;font-size:15px;padding:12px 0;position:relative}
+.menu a.nl::after{content:"";position:absolute;left:0;right:100%;bottom:6px;height:1px;background:currentColor;transition:right .45s var(--e)}
+.menu a.nl:hover::after,.menu a.nl.cur::after{right:0}
+.menu .btn{min-height:44px;padding:0 20px}
+.burger{display:none;background:none;border:0;min-height:44px;cursor:pointer;font-size:15px}
+#drawer{position:fixed;inset:0;z-index:70;background:var(--bk);color:var(--pp);display:flex;flex-direction:column;justify-content:center;padding:max(7vw,24px);clip-path:inset(0 0 100% 0);transition:clip-path .8s var(--e);visibility:hidden}
+#drawer.on{clip-path:inset(0);visibility:visible}
+#drawer a.big{font-size:clamp(44px,13vw,96px);text-decoration:none;padding:4px 0;display:block}
+#drawer .cl{position:absolute;top:20px;right:max(5vw,20px);background:none;border:0;min-height:44px;cursor:pointer}
+#drawer .sm{margin-top:36px;display:flex;flex-direction:column;gap:6px;font-size:15px;color:rgba(242,238,231,.6)}
+#drawer .sm a{text-decoration:none}
+#curtain{position:fixed;inset:0;background:var(--bk);z-index:65;transform:translateY(100%);pointer-events:none;display:grid;place-items:center;color:var(--pp);visibility:hidden}
+#curtain.go{visibility:visible;animation:cur .95s var(--e)}
+#curT{font-size:clamp(52px,11vw,180px)}
+@keyframes cur{0%{transform:translateY(100%)}45%,55%{transform:translateY(0)}100%{transform:translateY(-100%)}}
+#cur{position:fixed;left:0;top:0;z-index:99;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#F2EEE7;mix-blend-mode:difference;pointer-events:none;display:grid;place-items:center;transition:width .4s var(--e),height .4s var(--e),margin .4s var(--e);font-size:13px;font-weight:600;color:#000;opacity:0}
+#cur.big{width:92px;height:92px;margin:-46px 0 0 -46px;mix-blend-mode:normal}
+#cur.lnk{width:46px;height:46px;margin:-23px 0 0 -23px}
+@media (pointer:fine){#cur{opacity:1}}
+@media(max-width:980px){.menu a:not(.btn){display:none}.burger{display:block}}
+@media(max-width:520px){.menu .btn{display:none}.logo{font-size:16px}}
+</style>
+<a class="skip" href="#main" id="skip">Skip to content</a>
+<header class="nav" id="nav">
+  <a class="logo" href="#home" aria-label="Himkar Productions — home">HIMKAR<span>PRODUCTIONS</span></a>
+  <nav class="menu" aria-label="Main"><a class="nl" href="#work">Work</a><a class="nl" href="#services">Services</a><a class="nl" href="#studio">Studio</a><a class="nl" href="#white-label">White label</a><a class="btn" href="#contact">Start a project</a><button class="burger" id="burger" aria-expanded="false" aria-controls="drawer">Menu</button></nav>
+</header>
+<div id="drawer" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true"><button class="cl" id="cl">Close</button>
+  <a class="big x" href="#work">Work</a><a class="big x" href="#services">Services</a><a class="big x" href="#studio">Studio</a><a class="big x" href="#white-label">White label</a><a class="big x" href="#contact">Contact</a>
+  <div class="sm"><a href="#performance">Performance &amp; UGC</a><a href="#d2c">Complete D2C solution</a><a href="#founding-member">Founding Member Plan</a><a href="https://www.instagram.com/himkarproductions/" target="_blank" rel="noopener">Instagram @himkarproductions</a><span>info@himkarproductions.com · Gurugram, India</span></div></div>
+<div id="curtain" aria-hidden="true"><span id="curT" class="x"></span></div>
+<div id="cur" aria-hidden="true"><span id="curL"></span></div>
+<div id="main" tabindex="-1"></div>
+
+<!-- ============ HOME ============ -->
+<style>
+.hero{position:relative;height:100vh;height:100svh;min-height:600px;overflow:hidden;background:var(--bk);color:#F2EEE7}
+.hero .hv{position:absolute;inset:0;will-change:clip-path}
+.hero video,.hero .po{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,9,.55),rgba(10,10,9,0) 26%,rgba(10,10,9,0) 45%,rgba(10,10,9,.86));pointer-events:none}
+.hero .in{position:absolute;left:0;right:0;bottom:0;z-index:2;padding-bottom:max(5vh,30px)}
+.hero h1{margin:0;font-size:clamp(30px,8.5vw,164px);line-height:.86}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.02em}.hero h1 .ch{display:inline-block;transform:translateY(105%);animation:rise 1.2s var(--e) forwards}
+@keyframes rise{to{transform:none}}
+.hero .sub{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fade 1s .9s var(--e) forwards}
+@keyframes fade{to{opacity:1}}
+.hero .pos{margin:0;font-size:clamp(20px,2vw,28px);line-height:1.25;max-width:22em}
+.hero .pos .it{font-size:1.08em}
+.scrollcue{position:absolute;right:max(5vw,20px);top:50%;z-index:2;writing-mode:vertical-rl;font-size:12px;letter-spacing:.2em;color:rgba(242,238,231,.7);text-transform:uppercase}
+.intro p.big{margin:0;font-size:clamp(30px,4.2vw,64px);line-height:1.08;font-weight:500;letter-spacing:-.015em;max-width:21em;text-wrap:pretty}
+.intro .wd{opacity:.15;transition:opacity .5s}.intro .wd.on{opacity:1}
+.intro .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:clamp(50px,8vh,90px);border-top:1px solid var(--ln);padding-top:24px}
+.intro .cols b{display:block;font-size:18px;font-weight:600;margin-bottom:6px}
+.intro .cols span{color:var(--mut);font-size:15px}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(34px,5vh,60px)}
+/* film tiles */
+.films{display:flex;flex-direction:column;gap:clamp(14px,2.4vh,28px)}
+.tile{position:relative;display:block;width:100vw;margin-inline:calc(50% - 50vw);aspect-ratio:16/9;max-height:100svh;overflow:hidden;background:#151412;color:#fff;text-decoration:none;cursor:pointer}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 1.6s var(--e),filter 1s}
+.tile.in img,.tile:hover img{transform:scale(1)}
+.tile:hover img{filter:brightness(1.08)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,0) 30%,rgba(0,0,0,0) 48%,rgba(0,0,0,.8));pointer-events:none}
+.tile .ov{position:absolute;z-index:2;left:max(5vw,20px);right:max(5vw,20px);bottom:clamp(22px,6vh,64px);display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+.tile .ov .k{display:block;font-size:14px;opacity:.8;margin-bottom:12px}
+.tile .ov h3{margin:0;font-size:clamp(32px,6vw,104px);max-width:12em;text-wrap:balance}
+.tile .pl{flex:none;display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 22px;border-radius:99px;background:rgba(242,238,231,.95);color:#0A0A09;font-size:15px;font-weight:500;transition:transform .5s var(--e)}
+.tile:hover .pl{transform:scale(1.06)}
+.tile .no{position:absolute;z-index:2;top:clamp(18px,4vh,40px);right:max(5vw,20px);font-size:14px;opacity:.75}
+/* editorial services */
+.svl{border-top:1px solid var(--ln)}
+.svr{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 160px;gap:clamp(20px,3vw,48px);align-items:center;padding:clamp(22px,3.4vh,36px) 0;border-bottom:1px solid var(--ln);text-decoration:none;transition:padding .6s var(--e)}
+.svr h3{margin:0;font-size:clamp(30px,4.2vw,66px);transition:font-variation-settings .8s var(--e)}
+.svr p{margin:0;color:var(--mut);font-size:17px;max-width:28em}
+.svr .th{width:160px;aspect-ratio:4/3;overflow:hidden;border-radius:2px;background:var(--card)}
+.svr .th img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--e)}
+.svr:hover{padding-left:14px}.svr:hover .th img{transform:scale(1.08)}
+/* logos */
+.logos{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid var(--ln);border-left:1px solid var(--ln)}
+.logos div{display:grid;place-items:center;aspect-ratio:3/2;border-right:1px solid var(--ln);border-bottom:1px solid var(--ln);padding:12%}
+.logos img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;filter:var(--logo);opacity:.85;transition:opacity .3s,transform .5s var(--e),filter .7s}
+.logos div:hover img{opacity:1;transform:scale(1.06)}
+/* solutions */
+.sol{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,2vw,24px)}
+.sp{position:relative;min-height:min(86vh,820px);overflow:hidden;border-radius:2px;text-decoration:none;color:#F2EEE7;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(26px,4vw,56px)}
+.sp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.6s var(--e)}
+.sp:hover img{transform:scale(1.04)}
+.sp::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.1),rgba(0,0,0,.2) 40%,rgba(0,0,0,.85))}
+.sp>*:not(img){position:relative;z-index:2}
+.sp h3{margin:12px 0 0;font-size:clamp(38px,4.8vw,80px)}
+.sp p{margin:16px 0 26px;max-width:26em;color:rgba(242,238,231,.8)}
+.final{padding-block:clamp(110px,20vh,220px)}
+.final h2{font-size:clamp(54px,10vw,170px);margin:0}
+.final .row{margin-top:40px}
+@media(max-width:900px){.intro .cols{grid-template-columns:repeat(2,minmax(0,1fr))}.svr{grid-template-columns:minmax(0,1fr) 110px}.svr p{grid-column:1;grid-row:2}.svr .th{grid-column:2;grid-row:1/3;width:110px}.logos{grid-template-columns:repeat(3,minmax(0,1fr))}.sol{grid-template-columns:minmax(0,1fr)}.sp{min-height:72vh}.scrollcue{display:none}}
+@media(max-width:600px){.tile .pl{display:none}.tile .ov h3{font-size:28px}.tile .ov .k{margin-bottom:6px;font-size:13px}.tile .no{display:none}}
+</style>
+<style>
+/* HOME — restored pre-redesign landing page */
+#p-home .hero{min-height:560px}
+#p-home .hero video{opacity:.9}
+#p-home .hero::after{background:linear-gradient(180deg,rgba(13,12,11,.45),rgba(13,12,11,0) 30%,rgba(13,12,11,0) 55%,rgba(13,12,11,.75))}
+#p-home .hero .in{padding-bottom:max(5vh,28px)}
+#p-home .hero h1{font-size:clamp(20px,2vw,30px);line-height:1;letter-spacing:.02em}
+#p-home .hero h1 .ln{display:inline-block;overflow:hidden;vertical-align:bottom;padding:0}
+#p-home .hero .row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-top:16px}
+#p-home .hero p{margin:0;font-size:clamp(18px,1.6vw,22px);max-width:30em;line-height:1.35}
+#p-home .hero .bt{display:flex;gap:10px;flex-wrap:wrap}
+#p-home .hero .btn{color:#F2EEE7}#p-home .hero .btn.f{background:#F2EEE7;color:#0A0A09;border-color:#F2EEE7}#p-home .hero .btn:hover{background:#F2EEE7;color:#0A0A09}
+#p-home .intro{padding-block:clamp(90px,14vh,160px)}
+#p-home .intro p{margin:0;font-size:clamp(28px,3.8vw,56px);line-height:1.1;font-weight:500;letter-spacing:-.012em;max-width:22em;text-wrap:pretty}
+#p-home .intro .meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px}
+#p-home .sh{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+#p-home .sh h2{margin:0;font-size:clamp(38px,6.4vw,96px)}
+#p-home .sec{padding-block:clamp(80px,12vh,140px)}
+#featFilm .no{display:none}
+#p-home .disc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ln);margin-top:10px}
+#p-home .disc a{padding:28px 22px 34px 0;text-decoration:none;border-right:1px solid var(--ln);margin-right:22px}
+#p-home .disc a:last-child{border-right:0}
+#p-home .disc h3{margin:14px 0 8px;font-size:clamp(22px,2vw,28px);font-weight:600;line-height:1.1}
+#p-home .disc p{margin:0;color:var(--mut);font-size:16px}
+#p-home .disc .ar{display:inline-block;margin-top:18px;font-size:14px;transition:transform .4s var(--e)}
+#p-home .disc a:hover .ar{transform:translateX(6px)}
+#p-home .feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,2vw,28px)}
+#p-home .fp{position:relative;padding:clamp(28px,4vw,56px);border-radius:3px;text-decoration:none;min-height:420px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;border:1px solid var(--ln)}
+#p-home .fp.a{background:#161513}#p-home .fp.b{background:#1E1C19}
+#p-home .fp h3{margin:0;font-size:clamp(32px,4vw,60px)}
+#p-home .fp p{margin:16px 0 0;max-width:26em;font-size:17px;color:var(--mut)}
+#p-home .fp .go{margin-top:30px}
+#p-home .mq{overflow:hidden;padding-block:clamp(70px,10vh,120px);border-top:1px solid var(--ln)}
+#p-home .mq .tr{display:flex;align-items:center;width:max-content;animation:mq 40s linear infinite}
+#p-home .mq .cl{width:auto;flex:none;margin:0 clamp(28px,4vw,64px);opacity:.72;transition:opacity .3s,transform .4s var(--e)}
+#p-home .mq .cl:hover{opacity:1;transform:scale(1.06)}
+#p-home .mq:hover .tr{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+#p-home .cta{padding-block:clamp(100px,16vh,170px)}
+#p-home .cta h2{margin:0;font-size:clamp(46px,9vw,150px)}
+#p-home .cta .row{margin-top:34px}
+@media(max-width:860px){#p-home .disc{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#p-home .disc a:nth-child(2){border-right:0}#p-home .feat{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){#p-home .sec{padding-block:56px}#p-home .cta{padding-block:72px}#p-home .cta h2{font-size:clamp(40px,12vw,64px)}#p-home .intro{padding-block:64px}#p-home .intro p{font-size:26px}#p-home .mq{padding-block:44px}#p-home .sh h2{font-size:clamp(34px,10vw,48px)}#p-home .fp{min-height:0;padding:26px}#p-home .fp .go{margin-top:22px}#p-home .disc a{padding:22px 0}#p-home .mq .cl{transform:scale(.75);margin:0 14px}}
+@media(max-width:520px){#p-home .disc{grid-template-columns:minmax(0,1fr)}#p-home .disc a{border-right:0;border-bottom:1px solid var(--ln);margin-right:0}}
+</style>
+<main class="page" id="p-home" data-hero="1">
+  <section class="hero" aria-label="Showreel">
+    <div class="hv" id="hv"><video id="heroVid" class="reel" src="videos/showreel.mp4" poster="images/showreel-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Himkar Productions showreel"></video></div>
+    <div class="in w">
+      <h1 class="x" id="heroMark" aria-label="Himkar Productions">HIMKAR PRODUCTIONS</h1>
+      <div class="row"><p>Brand films, ad films and performance content for brands that want to be remembered — made in Gurgaon, shot across India.</p><div class="bt"><a class="btn f" href="#work">See our work</a></div></div>
+    </div>
+  </section>
+
+  <section class="intro w" aria-label="About">
+    <p id="introP">We're a full-service creative and production house. Films, ads, photography, performance content, websites and brand launches — everything a brand needs to look good and sell, under one roof.</p>
+    <div class="meta rv"><span class="lab">Gurgaon, Delhi NCR</span></div>
+  </section>
+
+
+  <section aria-label="Featured film" style="padding-bottom:clamp(40px,6vh,70px)">
+    <div class="w sh"><h2 class="x">Featured <span class="it">film</span></h2><a class="btn" href="#work">See all work →</a></div>
+    <div class="w"><div class="films" id="featFilm"></div></div>
+  </section>
+
+  <section class="sec" aria-label="What we do">
+    <div class="w">
+      <div class="sh"><h2 class="x">What we <span class="it">do</span></h2><a class="btn" href="#services">All services →</a></div>
+      <div class="disc">
+        <a href="#services" class="rv"><span class="lab">Films</span><h3>Brand & ad films</h3><p>Stories that hold up long after the scroll.</p><span class="ar">→</span></a>
+        <a href="#performance" class="rv"><span class="lab">Performance</span><h3>UGC & ad creative</h3><p>Fresh creative on a rhythm, so ads never go stale.</p><span class="ar">→</span></a>
+        <a href="#services" class="rv"><span class="lab">Stills</span><h3>Product & fashion photography</h3><p>Skin, fabric and product, lit properly.</p><span class="ar">→</span></a>
+        <a href="#d2c" class="rv"><span class="lab">D2C</span><h3>Complete D2C solution</h3><p>Store, content, launch and ads — one team.</p><span class="ar">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="w sec" aria-label="Featured offers">
+    <div class="feat">
+      <a class="fp a rv" href="#performance"><div><span class="lab">Performance content</span><h3 class="x" style="margin-top:14px">Ads that don't <span class="it">get tired.</span></h3><p>When creative fatigue hits, performance drops. We keep a steady supply of UGC and ad creative coming, so your campaigns keep running.</p></div><span class="btn go" style="align-self:flex-start">See performance work →</span></a>
+      <a class="fp b rv" href="#founding-member"><div><span class="lab">Founding Member Plan</span><h3 class="x" style="margin-top:14px">Launch your brand in <span class="it">21 days.</span></h3><p>Website, product imagery, banners, Meta page and Pixel — one team, one fixed price.</p></div><span class="btn go f" style="align-self:flex-start">View the plan →</span></a>
+    </div>
+  </section>
+
+  <section class="mq" aria-label="Brands we've worked with"><p class="lab w" style="margin-bottom:40px">Brands we've worked with</p><div class="tr" id="mq"></div></section>
+
+  <section class="cta" aria-label="Contact"><div class="w"><h2 class="x">Got a <span class="it">brief?</span></h2><div class="row"><a class="btn f" href="#contact">Tell us about it</a><span class="lab">or write to info@himkarproductions.com</span></div></div></section>
+</main>
+
+<!-- ============ WORK ============ -->
+<style>
+.ph{padding-top:clamp(140px,22vh,230px);padding-bottom:clamp(50px,8vh,90px)}
+.ph .h1{max-width:10em}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:36px}
+.jump button{min-height:44px;padding:0 18px;border:1px solid var(--ln);background:none;border-radius:99px;font-size:15px;cursor:pointer;transition:background .3s,color .3s}
+.jump button:hover{background:var(--fg);color:var(--bg)}
+.wsec{padding-top:clamp(90px,13vh,150px);scroll-margin-top:70px}
+.wsec:first-of-type{padding-top:0}
+.vgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1vw,14px)}
+.vv{position:relative;aspect-ratio:9/16;overflow:hidden;border-radius:10px;background:var(--card);cursor:pointer;color:#fff}
+.vv video,.vv img,.vv iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.vv::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 62%,rgba(0,0,0,.65));pointer-events:none}
+.vv .vl{position:absolute;left:12px;right:12px;bottom:12px;z-index:2;font-size:13px;line-height:1.35}
+.vv .vs{position:absolute;top:10px;right:10px;z-index:2;font-size:12px;background:rgba(0,0,0,.5);padding:5px 10px;border-radius:99px}
+.askpf{display:grid;grid-template-columns:minmax(0,1.3fr) auto;gap:30px;align-items:end;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);padding-block:clamp(36px,6vh,64px)}
+.askpf h3{margin:0;font-size:clamp(28px,3.4vw,52px);max-width:16em}
+.askpf p{margin:16px 0 0;color:var(--mut);max-width:34em}
+@media(max-width:800px){.askpf{grid-template-columns:minmax(0,1fr)}}
+.pgrid{columns:3 280px;column-gap:clamp(8px,1vw,14px)}
+.pgrid figure{margin:0 0 clamp(8px,1vw,14px);break-inside:avoid;position:relative;overflow:hidden;border-radius:2px;background:var(--card);cursor:zoom-in}
+.pgrid img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:transform 1.4s var(--e)}
+.pgrid img.ld{aspect-ratio:auto}
+.pgrid figure:hover img{transform:scale(1.04)}
+.pgrid figcaption{position:absolute;left:12px;bottom:10px;font-size:13px;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+@media(max-width:900px){.vgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.vgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.pgrid{columns:2}}
+</style>
+<main class="page" id="p-work">
+  <section class="w ph"><span class="lab kick">Portfolio</span><h1 class="h1 x up">Work</h1><p class="lead">Brand films, commercials and performance ads — made for brands across beauty, fashion, footwear and lifestyle.</p></section>
+  <section class="wsec" id="w-films" aria-label="Brand films and commercials" style="padding-bottom:clamp(100px,15vh,170px)"><div class="w sh"><h2 class="h3 x">Brand films <span class="it">&amp; commercials</span></h2><span class="lab">Click any film to watch</span></div><div class="w"><div class="films" id="allFilms"></div></div></section>
+</main>
+
+<!-- ============ SERVICES ============ -->
+<style>
+.svs{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(30px,6vw,110px);align-items:center;padding-block:clamp(70px,11vh,130px);border-top:1px solid var(--ln)}
+.svs.flip .vis{order:2}
+.svs .vis{aspect-ratio:4/3;overflow:hidden;border-radius:2px;background:var(--card)}
+.svs .vis img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.8s var(--e)}
+.svs .vis.in img{transform:scale(1)}
+.svs h2{font-size:clamp(40px,5.4vw,92px);margin:0}
+.svs p{color:var(--mut);font-size:18px;margin:20px 0 0;max-width:30em}
+.svs ul{list-style:none;margin:28px 0 32px;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 24px}
+.svs li{padding:10px 0;border-bottom:1px solid var(--ln);font-size:16px}
+@media(max-width:900px){.svs{grid-template-columns:minmax(0,1fr);gap:30px}.svs.flip .vis{order:0}}
+@media(max-width:520px){.svs ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="page" id="p-services">
+  <section class="w ph"><span class="lab kick">Services</span><h1 class="h1 x up">What we <span class="it">do</span></h1><p class="lead">Six disciplines under one roof — so the film, the photographs, the ads and the store all look like the same brand.</p></section>
+  <div id="svcList"></div>
+  <section class="final" style="border-top:1px solid var(--ln)"><div class="w"><h2 class="x up">Not sure where <span class="it">to start?</span></h2><p class="lead">Tell us what you're trying to achieve. We'll tell you what we'd make, and what it would take.</p><div class="row"><a class="btn f" href="#contact">Start a project</a><a class="btn wa" data-wa href="#" target="_blank" rel="noopener">WhatsApp us</a></div></div></section>
+</main>
+
+<!-- ============ STUDIO ============ -->
+<style>
+.st-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,100px);align-items:end}
+.st-hero .big{margin:0;font-size:clamp(28px,3vw,46px);line-height:1.15;font-weight:500;letter-spacing:-.01em}
+.bts{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(10px,1.2vw,16px)}
+.bts figure{margin:0;overflow:hidden;border-radius:2px;background:var(--card)}
+.bts figure:first-child{grid-row:span 2}
+.bts img{width:100%;height:100%;object-fit:cover}
+.bts figcaption{font-size:13px;color:var(--mut);padding-top:8px}
+.beliefs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,64px)}
+.beliefs div{border-top:1px solid var(--ln);padding-top:24px}
+.beliefs h3{margin:0 0 12px;font-size:clamp(26px,2.6vw,40px);font-weight:700;line-height:1.05}
+.beliefs p{margin:0;color:var(--mut)}
+.caps{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,6vw,100px)}
+.caps ul{list-style:none;margin:0;padding:0;columns:2;column-gap:40px}
+.caps li{padding:14px 0;border-bottom:1px solid var(--ln);break-inside:avoid;font-size:19px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,40px);counter-reset:s}
+.steps div{border-top:2px solid var(--fg);padding-top:20px}
+.steps h3{margin:0 0 10px;font-size:24px;font-weight:600}
+.steps p{margin:0;color:var(--mut);font-size:16px}
+.hire{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);padding-block:clamp(36px,6vh,70px)}
+@media(max-width:900px){.st-hero,.caps{grid-template-columns:minmax(0,1fr)}.beliefs,.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.bts{grid-template-columns:minmax(0,1fr)}.bts figure:first-child{grid-row:auto}}
+@media(max-width:560px){.beliefs,.steps{grid-template-columns:minmax(0,1fr)}.caps ul{columns:1}}
+</style>
+<main class="page" id="p-studio">
+  <section class="w ph"><span class="lab kick">Studio</span>
+    <div class="st-hero"><h1 class="h1 x up">Studio</h1><p class="big rv">From the first spark of an idea to the final frame, Himkar Productions brings brands to life through strategic creativity, impactful storytelling and world-class visual production.</p></div></section>
+  <section class="w" aria-label="Behind the scenes"><div class="bts">
+    <figure class="rv"><img src="images/stills/crew.webp" alt="Himkar crew setting up a camera on set" loading="lazy" decoding="async" width="1920" height="1080"></figure>
+    <figure class="rv"><img src="images/stills/greenscreen.webp" alt="Green-screen shoot in progress" loading="lazy" decoding="async" width="1920" height="1080"></figure>
+    <figure class="rv"><img src="images/stills/crew2.webp" alt="Director and crew reviewing a take on set" loading="lazy" decoding="async" width="1920" height="1080"><figcaption>On set — from our showreel.</figcaption></figure></div></section>
+  <section class="band w" aria-label="Who we are">
+    <div class="caps"><h2 class="h3 x">A production house, <span class="it">not a middleman.</span></h2>
+      <div><p class="lead" style="margin-top:0">We started in 2019 with a camera and a simple belief: brands deserve work that looks as good as what they're selling. Since then we've made campaigns, digital films, in-store work and a lot of content built for the feed — for beauty, fashion, footwear and lifestyle brands across India.</p><p class="lead">The people who pitch your idea are the people who shoot it, edit it and deliver it. That's why the work holds together — and why it ships on time.</p></div></div>
+  </section>
+  <section class="band" aria-label="What we believe"><div class="w"><div class="sh"><h2 class="h2 x">What we <span class="it">believe</span></h2></div>
+    <div class="beliefs"><div class="rv"><h3>The idea comes first.</h3><p>A beautiful frame with nothing to say is just a frame. We start with what the brand needs people to feel — then work out how to show it.</p></div><div class="rv"><h3>Made for where it lives.</h3><p>A brand film, a Reel and a product page need different things. We plan every shoot so each format is done properly, not cropped as an afterthought.</p></div><div class="rv"><h3>Fast, never careless.</h3><p>Brands move quickly and ads tire out. We move at that pace without cutting the corners people can see.</p></div></div></div></section>
+  <section class="band" aria-label="Capabilities" style="padding-top:0"><div class="w caps"><h2 class="h3 x">In-house <span class="it">capabilities</span></h2>
+    <ul class="rv"><li>Creative direction</li><li>Scripting &amp; concepts</li><li>Direction</li><li>Production &amp; casting</li><li>Cinematography</li><li>Photography</li><li>Editing</li><li>Colour grading</li><li>Sound design</li><li>Motion graphics</li><li>Performance ad creative</li><li>D2C websites &amp; Meta setup</li></ul></div></section>
+  <section class="band w" aria-label="How we work"><div class="sh"><h2 class="h2 x">How we <span class="it">work</span></h2></div>
+    <div class="steps"><div class="rv"><h3>Listen</h3><p>We get to the real goal — the product, the audience, and what has to land.</p></div><div class="rv"><h3>Plan</h3><p>Concept, script, look, casting and locations, agreed on paper before anyone is on set.</p></div><div class="rv"><h3>Make</h3><p>A lean, experienced crew shoots it — then we edit, grade and finish in-house.</p></div><div class="rv"><h3>Deliver</h3><p>Every cut and ratio you need, on time, ready to publish or run as ads.</p></div></div></section>
+  <section class="band" aria-label="Brands" style="padding-top:clamp(60px,9vh,110px)"><div class="w"><div class="sh"><h2 class="h3 x">Brands we've <span class="it">worked with</span></h2></div><div class="logos" id="logosStudio"></div></div></section>
+  <section class="band w"><div class="hire"><div><h2 class="h3 x">Join the <span class="it">crew.</span></h2><p class="lead" style="margin-top:14px">We're growing — producers, editors, cinematographers and sales. Send your work and a few lines about you.</p></div><a class="btn f" href="mailto:info@himkarproductions.com?subject=Joining%20the%20crew">info@himkarproductions.com</a></div></section>
+</main>
+
+<!-- ============ PERFORMANCE ============ -->
+<style>
+.hl-list{border-top:1px solid var(--ln)}
+.hl-list div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px;padding:26px 0;border-bottom:1px solid var(--ln);align-items:baseline}
+.hl-list h3{margin:0;font-size:clamp(24px,2.6vw,40px);font-weight:700;line-height:1.05}
+.hl-list p{margin:0;color:var(--mut)}
+.packs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:1px solid var(--ln)}
+.pk{padding:34px clamp(20px,2.4vw,36px) 36px 0;display:flex;flex-direction:column;gap:14px;border-right:1px solid var(--ln)}
+.pk+.pk{padding-left:clamp(20px,2.4vw,36px)}.pk:last-child{border-right:0}
+.pk h3{margin:0;font-size:26px;font-weight:700}
+.pk .pr{font-size:clamp(40px,4vw,64px)}
+.pk ul{margin:0;padding:0 0 0 18px;color:var(--mut)}.pk li{padding:3px 0}
+.pk .btn{margin-top:auto;align-self:flex-start}
+@media(max-width:900px){.hl-list div{grid-template-columns:minmax(0,1fr);gap:6px}.packs{grid-template-columns:minmax(0,1fr)}.pk,.pk+.pk{padding:30px 0;border-right:0;border-bottom:1px solid var(--ln)}}
+</style>
+<main class="page" id="p-performance">
+  <section class="w ph" style="padding-bottom:clamp(40px,6vh,70px)"><span class="lab kick">Performance &amp; UGC content</span><h1 class="h1 x up">Ads that <span class="it">keep</span> working.</h1><p class="lead">Every ad tires out. When it does, results drop. We produce UGC, product and direct-response creative on a steady rhythm — in multiple variations, built for Meta and Reels.</p><div class="row" style="margin-top:32px"><a class="btn f" href="#contact" data-need="Performance / UGC content">Enquire about creative packs</a><a class="btn" href="#packs">See content packs</a></div></section>
+  <section class="w" aria-label="Vertical ad previews"><div class="vgrid"></div><p class="note vnote">Sample clips cut from our showreel — vertical ad cuts are being added.</p></section>
+  <section class="band w" aria-label="What we produce"><div class="sh"><h2 class="h2 x">What we <span class="it">produce</span></h2></div>
+    <div class="hl-list"><div class="rv"><h3>UGC advertisements</h3><p>Creator-style videos that feel real — reviews, routines, unboxings and honest reactions.</p></div><div class="rv"><h3>Product advertisements</h3><p>Clear product moments: textures, results, demos and the details that make people buy.</p></div><div class="rv"><h3>Direct-response creatives</h3><p>Strong hooks in the first seconds, one clear message and a reason to act now.</p></div><div class="rv"><h3>Multiple creative variations</h3><p>Different hooks, angles, edits and ratios from the same shoot, so you can test what works.</p></div><div class="rv"><h3>Consistent content production</h3><p>New creative arriving on a regular schedule, before your current ads burn out.</p></div></div></section>
+  <section class="band" id="packs" aria-label="Content packs"><div class="w"><div class="sh"><h2 class="h2 x">Content <span class="it">packs</span></h2></div>
+    <div class="packs">
+      <div class="pk rv"><span class="lab">Content pack</span><h3>Fresh ad creative, every month</h3><div class="pr x"><span class="lab" style="display:block;font-size:15px;font-weight:400;font-variation-settings:normal;letter-spacing:0;margin-bottom:6px">Starting at</span>₹1,50,000</div><ul><li>Larger set of ad videos for brands scaling spend</li><li>More hooks and formats to test</li><li>Shot and edited for Meta and Reels</li></ul><a class="btn f" href="#contact" data-need="Performance / UGC content" data-msg="Interested in: the content pack (starting at ₹1,50,000)">Enquire</a></div>
+      <div class="pk rv"><span class="lab">Custom</span><h3>Campaigns &amp; bigger shoots</h3><div class="pr x">Quote</div><ul><li>Campaign shoots and larger productions</li><li>Built around your brief and timelines</li><li>Talent, locations and crew to match</li></ul><a class="btn" href="#contact" data-need="Performance / UGC content" data-msg="Interested in: a custom campaign">Get a quote</a></div>
+    </div><p class="note">Final deliverables for each pack are confirmed on a call.</p></div></section>
+</main>
+
+<!-- ============ REELS (ad landing feed) ============ -->
+<style>
+html.snap{scroll-snap-type:y proximity}
+.ri{min-height:100svh;scroll-snap-align:start;position:relative;display:grid;place-items:center;align-content:center;gap:20px;padding:90px 0 60px}
+.phn{position:relative;width:min(1100px,90vw);aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#151412}
+.phn img,.phn iframe,.phn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.phn.vert{width:auto;height:min(76svh,760px);aspect-ratio:9/16}
+.inf{width:min(1100px,90vw);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px}
+.inf h2{margin:0;font-size:clamp(26px,3vw,44px)}
+.rintro{text-align:center;padding-inline:6vw}
+.rend{text-align:center;padding-inline:6vw}
+.rcta{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:50;display:none}
+html.snap .rcta{display:inline-flex}
+</style>
+
+
+<!-- ============ D2C ============ -->
+<style>
+.big4{font-size:clamp(56px,11vw,190px);margin:0;line-height:.86}
+.big4 span{display:block}.big4 span:nth-child(even){font-family:Newsreader,serif;font-style:italic;font-weight:300;letter-spacing:0;padding-left:.6em}
+.stg{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,6vw,110px);padding-block:clamp(50px,8vh,100px);border-top:1px solid var(--ln)}
+.stg .side{position:sticky;top:100px;align-self:start}
+.stg .side h2{margin:6px 0 0;font-size:clamp(44px,6.4vw,110px)}
+.stg .side p{margin:16px 0 0;color:var(--mut);max-width:22em}
+.stg ul{list-style:none;margin:0;padding:0}
+.stg li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px;padding:22px 0;border-bottom:1px solid var(--ln)}
+.stg li b{font-size:clamp(19px,1.6vw,23px);font-weight:600;line-height:1.25}
+.stg li span{color:var(--mut);font-size:16px}
+.ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--ln)}
+.way{padding:34px clamp(20px,2.4vw,36px) 36px 0;display:flex;flex-direction:column;gap:12px;text-decoration:none;border-right:1px solid var(--ln)}
+.way+.way{padding-left:clamp(20px,2.4vw,36px)}.way:last-child{border-right:0}
+.way h3{margin:0;font-size:clamp(24px,2.2vw,32px);font-weight:700;line-height:1.05}
+.way .pr{font-size:clamp(34px,3.4vw,52px)}
+.way p{margin:0;color:var(--mut)}
+.way .go{margin-top:auto;padding-top:10px;font-size:15px;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:900px){.stg{grid-template-columns:minmax(0,1fr)}.stg .side{position:static}.ways{grid-template-columns:minmax(0,1fr)}.way,.way+.way{padding:28px 0;border-right:0;border-bottom:1px solid var(--ln)}}
+@media(max-width:560px){.stg li{grid-template-columns:minmax(0,1fr);gap:6px}}
+</style>
+<main class="page" id="p-d2c">
+  <section class="w ph"><span class="lab kick">Complete D2C solution</span><h1 class="x big4"><span>Build it.</span><span>Shoot it.</span><span>Launch it.</span><span>Scale it.</span></h1><p class="lead">Everything a direct-to-consumer brand needs — store, content, launch and ads — from one team that already makes brands look world-class.</p><div class="row" style="margin-top:32px"><a class="btn f" href="#contact" data-need="Complete D2C solution">Talk about your brand</a><a class="btn" href="#founding-member">Launching? See the Founding Member Plan</a></div></section>
+  <section class="w" aria-label="The four stages">
+    <div class="stg"><div class="side"><span class="lab">Stage one</span><h2 class="x">Build</h2><p>A store that looks premium and is built to sell from day one.</p></div><ul class="rv"><li><b>Shopify / D2C website</b><span>Fast, mobile-first, high-converting store design and build.</span></li><li><b>Store setup</b><span>Products, collections and pages set up and ready for orders.</span></li><li><b>Landing pages</b><span>Pages built for launches, offers and ad campaigns.</span></li><li><b>Brand look &amp; feel</b><span>Creative direction so store, content and ads feel like one brand.</span></li></ul></div>
+    <div class="stg"><div class="side"><span class="lab">Stage two</span><h2 class="x">Shoot</h2><p>The content that makes people stop, trust and buy.</p></div><ul class="rv"><li><b>Product photography</b><span>Clean, consistent catalogue and hero shots for every product.</span></li><li><b>Model &amp; lifestyle shoots</b><span>Your product on real people, in real moments.</span></li><li><b>Catalogue images at scale</b><span>Consistent product images in bulk, with AI-assisted workflows.</span></li><li><b>Product videos &amp; brand films</b><span>Demos, launch films and the story behind the brand.</span></li><li><b>Banners &amp; creatives</b><span>Website banners, social posts and launch creatives.</span></li></ul></div>
+    <div class="stg"><div class="side"><span class="lab">Stage three</span><h2 class="x">Launch</h2><p>Go live with everything in place — tracking included.</p></div><ul class="rv"><li><b>Meta page &amp; Instagram setup</b><span>Your brand presence, ready for ads.</span></li><li><b>Pixel &amp; tracking setup</b><span>Ad spend measurable from day one.</span></li><li><b>Launch campaign content</b><span>Teasers, launch films and a first ad set, ready to go.</span></li></ul></div>
+    <div class="stg"><div class="side"><span class="lab">Stage four</span><h2 class="x">Scale</h2><p>Keep ads fresh and results growing, month after month.</p></div><ul class="rv"><li><b>Performance ad creative</b><span>Hooks, UGC, founder-led and product ads for Meta and Reels.</span></li><li><b>UGC videos</b><span>Creator-style content that feels real and converts.</span></li><li><b>Creative refresh on a rhythm</b><span>New ads before the old ones burn out.</span></li><li><b>Ads management</b><span>Meta campaigns planned, run and optimised for sales.</span></li></ul></div>
+  </section>
+  <section class="band" aria-label="Ways to start"><div class="w"><div class="sh"><h2 class="h2 x">Ways to <span class="it">start</span></h2></div>
+    <div class="ways">
+      <a class="way rv" href="#founding-member"><span class="lab">New brands</span><h3>Founding Member Plan</h3><div class="pr x">₹1,99,000</div><p>Website, product images, banners, Meta page and Pixel — live in 21 days.</p><span class="go">View the plan</span></a>
+      <a class="way rv" href="#contact" data-need="Complete D2C solution"><span class="lab">Growing brands</span><h3>Customised plan</h3><div class="pr x">Custom</div><p>Store, content, launch and ads — planned around your stage and budget.</p><span class="go">Get a custom plan</span></a>
+    </div></div></section>
+  <section class="final"><div class="w"><h2 class="x up">Ready to build <span class="it">your brand?</span></h2><div class="row"><a class="btn f" href="#contact" data-need="Complete D2C solution">Start a project</a><a class="btn wa" data-wa href="#" target="_blank" rel="noopener">WhatsApp us</a></div></div></section>
+</main>
+
+<!-- ============ FOUNDING MEMBER ============ -->
+<style>
+.fm-top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(30px,6vw,100px);align-items:end}
+.price{border-top:2px solid var(--fg);padding-top:22px}
+.price .pr{font-size:clamp(42px,4.6vw,84px);margin:6px 0 10px;white-space:nowrap}
+.price{min-width:0}.price p{margin:0 0 24px;color:var(--mut)}
+.inc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ln)}
+.inc div{padding:28px 24px 32px 0;border-bottom:1px solid var(--ln)}
+.inc b{display:block;font-size:clamp(20px,1.8vw,26px);font-weight:600;margin-bottom:8px;line-height:1.2}
+.inc span{color:var(--mut)}
+.tl{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,6vw,100px)}
+.tl .days{font-size:clamp(110px,16vw,260px);line-height:.8;margin:0}
+.proc{list-style:none;margin:0;padding:0;counter-reset:p}
+.proc li{counter-increment:p;display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;padding:20px 0;border-bottom:1px solid var(--ln)}
+.proc li::before{content:counter(p);font-weight:800;font-variation-settings:"wdth" 125;font-size:22px;color:var(--mut)}
+.proc b{display:block;font-size:20px;font-weight:600}
+.proc span{color:var(--mut)}
+.terms{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,6vw,100px)}
+.terms ul{margin:0;padding:0;list-style:none}
+.terms li{padding:16px 0;border-bottom:1px solid var(--ln);color:var(--mut)}
+.terms li b{color:var(--fg);font-weight:600}
+@media(max-width:900px){.fm-top,.tl,.terms{grid-template-columns:minmax(0,1fr)}.inc{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:560px){.inc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="page" id="p-founding-member">
+  <section class="w ph"><span class="lab kick">Founding Member Plan</span>
+    <div class="fm-top"><div><h1 class="x up" style="font-size:clamp(54px,8.6vw,150px);margin:0">Launch your brand in <span class="it">21 days.</span></h1><p class="lead">For founders who want to launch properly without hiring five agencies. We build the store, create the product images and set up Meta — one team, one fixed price.</p></div>
+      <div class="price rv"><span class="lab">One-time price</span><div class="pr x">₹1,99,000</div><p>Everything below, delivered in 21 days.</p><a class="btn f" href="#contact" data-need="Founding Member Plan">Start your launch</a></div></div></section>
+  <section class="band" aria-label="What's included"><div class="w"><div class="sh"><h2 class="h2 x">What's <span class="it">included</span></h2><span class="lab">Deliverables</span></div>
+    <div class="inc"><div class="rv"><b>A fast, high-converting website</b><span>Single-page store built to sell.</span></div><div class="rv"><b>5 products listed</b><span>Set up and ready to take orders.</span></div><div class="rv"><b>All product images</b><span>Generated with AI — clean, consistent and on-brand.</span></div><div class="rv"><b>All banners</b><span>For the site and your launch.</span></div><div class="rv"><b>Meta page setup</b><span>Your brand, ready for ads.</span></div><div class="rv"><b>Pixel setup</b><span>Tracking in place from day one.</span></div></div></div></section>
+  <section class="band w" aria-label="Timeline and process"><div class="tl"><div><span class="lab">Timeline</span><p class="days x">21</p><p class="lead">days from kickoff to launch.</p></div>
+    <div><span class="lab">Process</span><ol class="proc" style="margin-top:12px"><li><div><b>Kickoff</b><span>We understand your brand, products and audience, and agree the plan.</span></div></li><li><div><b>Product images</b><span>We create AI-generated images for your 5 products, plus banners.</span></div></li><li><div><b>Store build</b><span>We design and build your single-page store and list the products.</span></div></li><li><div><b>Meta setup</b><span>We set up your Meta page and Pixel so you're ready for ads.</span></div></li><li><div><b>Review &amp; launch</b><span>You review everything, we make final changes, and you go live.</span></div></li></ol></div></div></section>
+  <section class="band" aria-label="Payment terms and conditions" style="padding-top:clamp(60px,9vh,110px)"><div class="w terms"><h2 class="h3 x">Payment terms <span class="it">&amp; conditions</span></h2><ul id="fmTerms"></ul></div></section>
+  <section class="final"><div class="w"><h2 class="x up">Ready to <span class="it">launch?</span></h2><div class="row"><a class="btn f" href="#contact" data-need="Founding Member Plan">Start your launch</a><a class="btn wa" data-wa href="#" target="_blank" rel="noopener">WhatsApp us</a></div></div></section>
+</main>
+
+<!-- ============ WHITE LABEL ============ -->
+<style>
+.wl-hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(30px,6vw,100px);align-items:end}
+.wl-img{margin-top:clamp(40px,6vh,70px);aspect-ratio:21/9;overflow:hidden;border-radius:2px;background:var(--card)}
+.wl-img img{width:100%;height:100%;object-fit:cover}
+.promise{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,64px)}
+.promise div{border-top:1px solid var(--ln);padding-top:24px}
+.promise h3{margin:0 0 12px;font-size:clamp(24px,2.4vw,36px);font-weight:700;line-height:1.05}
+.promise p{margin:0;color:var(--mut)}
+@media(max-width:900px){.wl-hero{grid-template-columns:minmax(0,1fr)}.promise{grid-template-columns:minmax(0,1fr)}.wl-img{aspect-ratio:16/10}}
+</style>
+<main class="page" id="p-white-label">
+  <section class="w ph"><span class="lab kick">White-label production — for agencies</span>
+    <div class="wl-hero"><h1 class="h1 x up">Your name <span class="it">on the work.</span></h1><p class="lead rv" style="margin-top:0">Agencies bring the client and the idea. We bring the crew, the cameras and the finish — and deliver everything under your agency's name. Your client only ever sees you.</p></div>
+    <div class="row" style="margin-top:34px"><a class="btn f" href="#contact" data-need="White-label production">Talk to us about a project</a><a class="btn" href="#work">See our work</a></div>
+    <div class="wl-img rv"><img src="images/stills/crew.webp" alt="Production crew on set" loading="lazy" decoding="async" width="1920" height="1080"></div></section>
+  <section class="band w" aria-label="What we promise agencies"><div class="sh"><h2 class="h2 x">How it <span class="it">works for you</span></h2></div>
+    <div class="promise"><div class="rv"><h3>Your brand, not ours.</h3><p>No Himkar logos, credits or watermarks on anything we deliver. On set, our crew works as part of your team.</p></div><div class="rv"><h3>Your client, always.</h3><p>The client relationship stays with you. We don't approach or pitch your clients — before, during or after the project.</p></div><div class="rv"><h3>Kept confidential.</h3><p>Happy to sign your NDA. Projects aren't shown in our portfolio unless you say so.</p></div></div></section>
+  <section class="band w" aria-label="What we can shoot for you" style="padding-top:0"><div class="sh"><h2 class="h2 x">What we can <span class="it">make for you</span></h2></div>
+    <div class="hl-list"><div class="rv"><h3>Brand films &amp; commercials</h3><p>Concept to final grade, or just the shoot — whatever part of the job you need.</p></div><div class="rv"><h3>Product &amp; fashion photography</h3><p>Catalogue, hero, lifestyle and model shoots for your clients' brands.</p></div><div class="rv"><h3>Performance &amp; UGC ads</h3><p>Ad creative and creator-style videos at volume, ready for your media team to run.</p></div><div class="rv"><h3>Post-production</h3><p>Editing, colour, sound and versions — as an extension of your in-house team.</p></div></div></section>
+  <section class="band w" aria-label="Process" style="padding-top:0"><div class="sh"><h2 class="h2 x">The <span class="it">process</span></h2></div>
+    <div class="steps"><div class="rv"><h3>Brief</h3><p>Share the brief, deliverables and timeline. We'll ask the right production questions.</p></div><div class="rv"><h3>Quote</h3><p>A clear production quote for you to mark up and present to your client.</p></div><div class="rv"><h3>Shoot</h3><p>We plan and shoot as your team, with you or your client on set if you like.</p></div><div class="rv"><h3>Deliver</h3><p>Unbranded files in every format you need, ready to present as your own.</p></div></div></section>
+  <section class="final"><div class="w"><span class="lab kick">For agencies, studios and consultants</span><h2 class="x up">Shoot under <span class="it">your name.</span></h2><div class="row"><a class="btn f" href="#contact" data-need="White-label production">Start a white-label project</a><a class="btn wa" data-wa href="#" target="_blank" rel="noopener">WhatsApp us</a><span class="lab">info@himkarproductions.com</span></div></div></section>
+</main>
+
+<!-- ============ CONTACT ============ -->
+<style>
+.ct{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(40px,7vw,120px)}
+.cinfo .item{padding:22px 0;border-bottom:1px solid var(--ln)}
+.cinfo .item:first-child{border-top:1px solid var(--ln)}
+.cinfo .item a{font-size:clamp(20px,1.8vw,26px);text-decoration:none}
+.cinfo .item a:hover{text-decoration:underline}
+.next{margin-top:36px}.next ol{margin:10px 0 0;padding-left:20px;color:var(--mut)}.next li{padding:4px 0}
+form{display:grid;gap:26px}
+fieldset{border:0;padding:0;margin:0}
+legend,label.l{font-size:14px;color:var(--mut);margin-bottom:10px;display:block}
+.ch{display:flex;flex-wrap:wrap;gap:8px}
+.ch label{position:relative}.ch input{position:absolute;opacity:0;width:1px;height:1px}
+.ch span{display:inline-flex;align-items:center;min-height:42px;padding:0 16px;border:1px solid var(--ln);border-radius:99px;font-size:15px;cursor:pointer;transition:background .25s,color .25s}
+.ch input:checked+span{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.ch input:focus-visible+span{outline:2px solid #C9A46A;outline-offset:2px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+input[type=text],input[type=email],input[type=tel],input[type=url],textarea{width:100%;background:transparent;border:0;border-bottom:1px solid var(--ln);color:inherit;font:inherit;font-size:17px;padding:10px 0 12px;outline:none;border-radius:0}
+input:focus,textarea:focus{border-bottom-color:var(--fg)}
+textarea{min-height:110px;resize:vertical}
+.hp{position:absolute;left:-9999px}
+.msg{display:none;border:1px solid var(--ln);padding:22px;border-radius:4px}.msg.on{display:block}
+.msg p{margin:6px 0 0;color:var(--mut)}
+.err{color:#FF8A73;font-size:15px;margin:0;min-height:1em}
+@media(max-width:900px){.ct,.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="page" id="p-contact">
+  <section class="w ph" style="padding-bottom:clamp(40px,6vh,70px)"><span class="lab kick">Contact</span><h1 class="h1 x up">Start a <span class="it">project</span></h1><p class="lead">Tell us about your brand and what you need. We'll come back with ideas and next steps.</p></section>
+  <section class="w" style="padding-bottom:clamp(100px,15vh,170px)"><div class="ct">
+    <div class="cinfo">
+      <div class="item" data-wa-item><span class="lab">WhatsApp</span><br><a data-wa href="#" target="_blank" rel="noopener">Message us on WhatsApp</a></div>
+      <div class="item"><span class="lab">General enquiries</span><br><a href="mailto:info@himkarproductions.com">info@himkarproductions.com</a></div>
+      <div class="item"><span class="lab">Write directly to Rahul</span><br><a href="mailto:rahul@himkarproductions.com">rahul@himkarproductions.com</a></div>
+      <div class="item"><span class="lab">Studio</span><br><span style="font-size:clamp(20px,1.8vw,26px)">Gurugram, Delhi NCR, India</span></div>
+      <div class="next"><span class="lab">What happens next</span><ol><li>We read your enquiry and reply by email or WhatsApp.</li><li>A short call to understand the brief.</li><li>A proposal with the plan, timeline and cost.</li></ol></div>
+    </div>
+    <form id="form" novalidate>
+      <div class="two"><div><label class="l" for="nm">Name *</label><input id="nm" name="name" type="text" autocomplete="name" required></div><div><label class="l" for="br">Company / brand</label><input id="br" name="brand" type="text" autocomplete="organization"></div></div>
+      <div class="two"><div><label class="l" for="em">Email *</label><input id="em" name="email" type="email" autocomplete="email" required></div><div><label class="l" for="ph">Phone / WhatsApp</label><input id="ph" name="phone" type="tel" autocomplete="tel"></div></div>
+      <div><label class="l" for="ws">Website or Instagram</label><input id="ws" name="website" type="text" inputmode="url" placeholder=""></div>
+      <fieldset><legend>What do you need?</legend><div class="ch" id="need"></div></fieldset>
+      <fieldset><legend>Budget</legend><div class="ch" id="bud"></div></fieldset>
+      <fieldset><legend>Timeline</legend><div class="ch" id="tim"></div></fieldset>
+      <div><label class="l" for="ms">Tell us about the project</label><textarea id="ms" name="message"></textarea></div>
+      <input class="hp" type="text" id="hpf" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn f" type="submit" id="sendBtn" style="justify-self:start">Send enquiry</button>
+      <div class="msg" id="ok" role="status"></div>
+    </form>
+  </div></section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<style>
+footer{background:var(--bk);color:var(--pp);padding:0 0 32px;overflow:hidden}
+footer .big{font-size:clamp(30px,4.4vw,64px);margin:0 0 26px}
+.ft{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:30px;padding-top:40px;border-top:1px solid rgba(242,238,231,.14)}
+.ft h4{margin:0 0 14px;font-size:14px;font-weight:500;color:rgba(242,238,231,.55)}
+.ft a{display:block;text-decoration:none;padding:5px 0}.ft a:hover{text-decoration:underline}
+.ft p{margin:0;color:rgba(242,238,231,.6);max-width:24em}
+.soc{display:flex;gap:10px;margin-top:12px}.ft .soc a{display:grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid rgba(242,238,231,.2);border-radius:50%;transition:background .3s,color .3s}.ft .soc a:hover{background:#F2EEE7;color:#0A0A09;text-decoration:none}
+.fbot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:60px;font-size:13px;color:rgba(242,238,231,.55)}
+.flogo{font-weight:800;font-variation-settings:"wdth" 125;font-size:16px;letter-spacing:.03em;text-decoration:none;color:var(--pp)}.flogo span{font-weight:400;font-variation-settings:"wdth" 100;margin-left:5px}
+@media(max-width:860px){.ft{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ft>div:first-child{grid-column:1/-1}}
+</style>
+<footer>
+  <div class="w">
+    <div class="ft">
+      <div><p>From campaign concepts to final frames, Himkar Productions delivers creative direction, filmmaking and photography for brands, agencies and businesses.</p></div>
+      <div><h4>Studio</h4><a href="#work">Work</a><a href="#services">Services</a><a href="#studio">Studio</a><a href="#contact">Contact</a></div>
+      <div><h4>For brands &amp; agencies</h4><a href="#d2c">Complete D2C solution</a><a href="#white-label">White-label production</a><a href="#performance">Performance &amp; UGC</a><a href="#founding-member">Founding Member Plan</a></div>
+      <div><h4>Contact</h4><a href="mailto:info@himkarproductions.com">info@himkarproductions.com</a><a href="mailto:rahul@himkarproductions.com">rahul@himkarproductions.com</a><div class="soc"><a href="https://www.instagram.com/himkarproductions/" target="_blank" rel="noopener" aria-label="Himkar Productions on Instagram" title="Instagram @himkarproductions"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.youtube.com/@himkarproductions" target="_blank" rel="noopener" aria-label="Himkar Productions on YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M22.5 7.2a2.8 2.8 0 0 0-2-2C18.8 4.7 12 4.7 12 4.7s-6.8 0-8.5.5a2.8 2.8 0 0 0-2 2C1 8.9 1 12 1 12s0 3.1.5 4.8a2.8 2.8 0 0 0 2 2c1.7.5 8.5.5 8.5.5s6.8 0 8.5-.5a2.8 2.8 0 0 0 2-2c.5-1.7.5-4.8.5-4.8s0-3.1-.5-4.8zM9.8 15.1V8.9l5.6 3.1-5.6 3.1z"/></svg></a></div></div>
+    </div>
+    <div class="fbot"><a class="flogo" href="#home">HIMKAR<span>PRODUCTIONS</span></a><span>© <span id="yr">2026</span> Himkar Productions · Gurugram, India</span><a href="#home" id="toTop" style="color:inherit">Back to top ↑</a></div>
+  </div>
+</footer>
+
+<!-- ============ OVERLAYS ============ -->
+<style>
+#theater{position:fixed;inset:0;z-index:90;background:#000;color:#F2EEE7;display:none;flex-direction:column}
+#theater.on{display:flex;animation:fade .5s var(--e)}
+#theater .tbar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px max(4vw,16px)}
+#theater .tt{font-size:15px}#theater .tt b{font-weight:600}#theater .tt span{color:rgba(242,238,231,.6);margin-left:8px}
+#theater .scr{flex:1;display:grid;place-items:center;padding:0 max(4vw,12px);min-height:0}
+#theater .fr{position:relative;width:min(100%,calc((100svh - 160px)*16/9));aspect-ratio:16/9;background:#111}
+#theater .fr iframe,#theater .fr video{position:absolute;inset:0;width:100%;height:100%;border:0}
+#theater .fb{position:absolute;inset:0;display:none;place-items:center;text-align:center;padding:20px;color:rgba(242,238,231,.8)}
+.noyt #theater .fb{display:grid}.noyt #theater iframe{display:none}
+#theater .tnav{display:flex;justify-content:center;gap:10px;padding:16px}
+#theater button{background:none;border:1px solid rgba(242,238,231,.3);color:#F2EEE7;border-radius:99px;min-height:44px;min-width:44px;padding:0 18px;cursor:pointer}
+#theater button:hover{background:#F2EEE7;color:#000}
+#lb{position:fixed;inset:0;z-index:92;background:rgba(10,10,9,.97);display:none;place-items:center}
+#lb.on{display:grid}
+#lb img{max-width:92vw;max-height:84vh;object-fit:contain}
+#lb button{position:absolute;background:none;border:1px solid rgba(242,238,231,.3);color:#F2EEE7;border-radius:99px;min-height:44px;min-width:44px;padding:0 16px;cursor:pointer}
+#lb .lc{top:16px;right:max(4vw,16px)}#lb .lp{left:max(3vw,12px);top:50%}#lb .ln{right:max(3vw,12px);top:50%}
+#lb .lt{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:rgba(242,238,231,.6);font-size:14px}
+</style>
+<div id="theater" role="dialog" aria-modal="true" aria-label="Film player"><div class="tbar"><div class="tt" id="tTitle"></div><button id="tClose">Close</button></div><div class="scr"><div class="fr" id="tFrame"><div class="fb">This film plays here on the live website.</div></div></div><div class="tnav"><button id="tPrev" aria-label="Previous film">← Previous</button><button id="tNext" aria-label="Next film">Next →</button></div></div>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><img alt=""><button class="lc">Close</button><button class="lp" aria-label="Previous photo">←</button><button class="ln" aria-label="Next photo">→</button><p class="lt"></p></div>
+
+<style>
+/* mobile spacing pass */
+@media(max-width:600px){
+ .band{padding-block:64px}.final{padding-block:84px}.ph{padding-top:112px;padding-bottom:36px}.wsec{padding-top:64px}
+ .h1{font-size:clamp(48px,14vw,72px)}.h2{font-size:clamp(38px,11vw,56px)}.final h2{font-size:clamp(42px,12vw,64px)}
+ .price .pr{font-size:44px}.tl .days{font-size:120px}
+ .ri{min-height:0;padding:44px 0}.rintro{min-height:82svh}.rend{min-height:70svh}
+ .svs{padding-block:56px}.svs h2{font-size:40px}
+ .stg{padding-block:40px}.stg .side h2{font-size:46px}
+ .big4{font-size:clamp(46px,13.5vw,64px)}
+ .sp{min-height:64vh}
+ .intro p.big{font-size:27px}
+ .hero .pos{font-size:19px}
+}
+</style>
+<script>
+{
+// =====================================================================
+// EDIT HERE — content & settings
+// =====================================================================
+// WhatsApp number with country code, digits only, e.g. '919876543210'. Empty = WhatsApp buttons hidden.
+const WHATSAPP='';
+// Enquiries go to this inbox through FormSubmit (free). The FIRST enquiry triggers a one-time
+// activation email to this address — click "Activate" in it, and every enquiry after that arrives.
+const FORM_TO='info@himkarproductions.com';
+// Optional: a Web3Forms access key (web3forms.com). If set, it is used instead of FormSubmit.
+const FORM_KEY='';
+
+// FILMS — YouTube video IDs from the Himkar Productions channel.
+const FILMS=[
+ {b:'Himkar Productions',t:'Featured film',c:'Brand film',yt:'z9mCzYJ90TU'},
+ {b:'Himkar Productions',t:'Brand film',c:'Brand film',yt:'AjozVPz7D80'},
+ {b:'Himkar Productions',t:'Digital film',c:'Digital film',yt:'tzrtoJswuMU'},
+ {b:'Blue Heaven',t:'Chocolate Lipstick',c:'Campaign film',yt:'B_JhwO9SFbo'},
+ {b:'The Body Shop',t:'The Body Shop campaign',c:'Campaign film',yt:'BlHomMMCT_k'},
+ {b:'Solethreads',t:'Brand campaign',c:'Brand film',yt:'sMwFVnhHMdg'},
+ {b:'Blackberrys',t:'Fit videos',c:'Fashion film',yt:'HmT6m_P7N2s'},
+ {b:'Svish',t:'Svish digital film',c:'Digital commercial',yt:'Jga-8bOFyKg'},
+ {b:'Colorbar',t:'Kajal — released across India',c:'Commercial',yt:'7ZmUQ4ksg5s'},
+ {b:'Blue Heaven',t:'Hyper lipstick',c:'Digital commercial',yt:'1eTaPPdGUJw'},
+ {b:'Techno',t:'Techno film',c:'Digital film',yt:'bWKnkuPXfjI'},
+ {b:'Cleanser',t:'Product launch',c:'Launch film',yt:'bjW48gLwaTA'}];
+const HOME_FILMS=[0,1,2];
+const PERF_FILMS=[
+ {b:'Blackberrys',t:'Spin Collection',c:'Collection film',yt:'F75D2h9yNSM'},
+ {b:'Solethreads',t:'Product marketing film',c:'Marketing video',yt:'euOCd6cStIA'}];
+const ECOM_FILMS=[{b:'Catalogue',t:'Catalogue video',c:'E-commerce film',yt:'i7pcEtgLATc'}];
+
+// VERTICAL 9:16 ads: {src:'videos/reels/name.mp4',brand,fmt} or {yt:'SHORT_ID',brand,fmt}. Empty = showreel samples.
+const VERTICAL=[];
+
+// PHOTOS — WebP, ~1600px long side, quality 80. Empty list = section shows "coming soon".
+const PH=n=>[1,2,3,4,5,6].map(i=>({src:`images/${n}/${n}-${String(i).padStart(2,'0')}.webp`,cap:''}));
+const PHOTOS={product:PH('product'),fashion:PH('model'),ecommerce:[]};
+const PHOTOS_ARE_PLACEHOLDERS=true;
+
+// SERVICES — title, line, what's included, image, enquiry tag
+const SERVICES=[
+ {id:'film',t:'Film production',l:'Brand films, commercials and campaign films — from concept and script to direction, shoot and final grade.',inc:['Brand & campaign films','TV-quality digital commercials','Product & launch films','Fashion & lifestyle films','Scripting & direction','Casting & locations'],img:'images/illus/film.svg',need:'Brand film / commercial'},
+ {id:'photo',t:'Photography',l:'Product, fashion, lifestyle and e-commerce photography, lit and styled to sell.',inc:['Product & hero shots','Fashion & lookbooks','Lifestyle & model shoots','E-commerce & catalogue','Beauty & skincare','Retouching'],img:'images/illus/photo.svg',need:'Photography'},
+ {id:'perf',t:'Performance creative',l:'Direct-response ad creative built for Meta and Reels — strong hooks, clear offers, multiple variations to test.',inc:['Hook-led ad edits','Product demo ads','Offer & launch ads','Multiple variations','Every ratio for every placement','Regular creative refresh'],img:'images/illus/perf.svg',need:'Performance / UGC content',href:'#performance'},
+ {id:'ugc',t:'UGC production',l:'Creator-style content that feels real — reviews, routines, unboxings, testimonials and founder-led videos.',inc:['Creator & talent sourcing','Scripts & hooks','Reviews & routines','Unboxings','Testimonials','Founder-led videos'],img:'images/illus/ugc.svg',need:'Performance / UGC content',href:'#performance'},
+ {id:'d2c',t:'D2C brand solutions',l:'Everything a D2C brand needs to launch and grow — store, product content, Meta setup and ads, from one team.',inc:['Shopify / D2C websites','Product imagery & banners','Meta page & Pixel setup','Launch content','Ads management','Founding Member Plan'],img:'images/illus/d2c.svg',need:'Complete D2C solution',href:'#d2c'},
+ {id:'post',t:'Post-production',l:'Editing, colour, sound and motion — finished in-house, with every cut-down and ratio you need.',inc:['Editing','Colour grading','Sound design & mix','Motion graphics','Cut-downs & versions','Subtitles & formats'],img:'images/illus/post.svg',need:'Post-production'}];
+
+// CLIENT LOGOS (white PNGs in logos/)
+const LOGOS=[['adidas','Adidas'],['blackberrys','Blackberrys'],['bira91','Bira 91'],['airtel','Airtel'],['boat','boAt'],['the-body-shop','The Body Shop'],['colorbar','Colorbar'],['blue-heaven','Blue Heaven'],['svish','Svish'],['fnp','FNP'],['solethreads','Solethreads'],['prolixr','Prolixr'],['delan','Delan'],['pulse','Pulse'],['drawn','Drawn'],['aj-dezines','AJ Dezines'],['extra-ordinnaire','Extra Ordinnaire']];
+
+// FOUNDING MEMBER — payment terms & conditions. ⚠ Confirm every line before going live.
+const FM_TERMS=[
+ ['Price','₹1,99,000 one-time, for the deliverables listed above.'],
+ ['Payment','Payment schedule is confirmed in your proposal before work begins.'],
+ ['Scope','Covers one single-page website, 5 products, product images and banners for those products, Meta page setup and Pixel setup. Anything beyond this is quoted separately.'],
+ ['Timeline','The 21 days start at kickoff, once we have your products and brand details.'],
+ ['Third-party costs','Shopify plan, domain, paid apps and ad spend are not included.'],
+ ['Taxes','Prices are exclusive of applicable GST.']];
+
+// =====================================================================
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const FINE=matchMedia('(pointer:fine)').matches;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.addEventListener('securitypolicyviolation',e=>{if(/youtube/.test(e.blockedURI||''))document.documentElement.classList.add('noyt')});
+$('#yr').textContent=new Date().getFullYear();
+
+// ---------- render: films ----------
+const yth=id=>`https://i.ytimg.com/vi/${id}/maxresdefault.jpg`;
+const FEATURED=[{b:'Blue Heaven',t:'Chocolate Lipstick',c:'Campaign film',yt:'B_JhwO9SFbo'}];
+const LISTS={feat:FEATURED,home:HOME_FILMS.map(i=>FILMS[i]),all:FILMS,perf:PERF_FILMS,ecom:ECOM_FILMS,reel:[...PERF_FILMS,...ECOM_FILMS]};
+const tile=(f,i,list)=>`<a class="tile" href="#work" data-list="${list}" data-i="${i}" aria-label="Play ${esc(f.b)} — ${esc(f.t)}"><img src="${yth(f.yt)}" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="no">${String(i+1).padStart(2,'0')}</span><div class="ov"><div><span class="k">${esc(f.b)} · ${esc(f.c)}</span><h3 class="x">${esc(f.t)}</h3></div><span class="pl">▶ Play film</span></div></a>`;
+const fill=(id,list)=>{const el=$('#'+id);if(el)el.innerHTML=LISTS[list].map((f,i)=>tile(f,i,list)).join('')};
+fill('featFilm','feat');fill('homeFilms','home');fill('allFilms','all');fill('perfFilms','perf');fill('ecomFilms','ecom');
+
+// ---------- render: services ----------
+if($('#homeSvc'))$('#homeSvc').innerHTML=SERVICES.map(s=>`<a class="svr" href="#services" data-svc="${s.id}"><h3 class="x">${esc(s.t)}</h3><p>${esc(s.l)}</p><div class="th"><img src="${s.img}" alt="" loading="lazy" decoding="async" width="1920" height="1080"></div></a>`).join('');
+$('#svcList').innerHTML=SERVICES.map((s,i)=>`<section class="w" id="svc-${s.id}"  style="scroll-margin-top:60px"><div class="svs${i%2?' flip':''}"><div class="vis"><img src="${s.img}" alt="Illustration for ${esc(s.t)}" loading="lazy" decoding="async" width="800" height="600"></div><div class="rv"><span class="lab kick">${String(i+1).padStart(2,'0')} / ${String(SERVICES.length).padStart(2,'0')}</span><h2 class="x">${esc(s.t)}</h2><p>${esc(s.l)}</p><ul>${s.inc.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="row"><a class="btn f" href="#contact" data-need="${esc(s.need)}">Enquire about ${esc(s.t.toLowerCase())}</a>${s.href?`<a class="btn" href="${s.href}">Learn more</a>`:''}</div></div></div></section>`).join('');
+
+// ---------- render: logos ----------
+const logoHTML=LOGOS.map(([f,n])=>`<div><img src="logos/${f}.png" alt="${esc(n)}" loading="lazy" decoding="async"></div>`).join('');
+if($('#logosHome'))$('#logosHome').innerHTML=logoHTML;$('#logosStudio').innerHTML=logoHTML;
+
+// ---------- home logo marquee ----------
+const B=[['adidas','Adidas',206,140],['blackberrys','Blackberrys',403,140],['bira91','Bira 91',424,140],['airtel','Airtel',143,140],['boat','boAt',343,140],['the-body-shop','The Body Shop',151,140],['colorbar','Colorbar',330,140],['blue-heaven','Blue Heaven',253,140],['svish','Svish',334,140],['fnp','FNP',288,140],['solethreads','Solethreads',141,140],['prolixr','Prolixr',520,138],['delan','Delan',397,140],['pulse','Pulse',243,140],['drawn','Drawn',496,140],['aj-dezines','AJ Dezines',332,140],['extra-ordinnaire','Extra Ordinnaire',520,91]];
+const mqh=B.map(([f,n,w,h])=>{const ar=w/h,hh=Math.round(56*Math.pow(ar,-.42)*1.25);return `<img class="cl" src="logos/${f}.png" alt="${n}" width="${Math.round(hh*ar)}" height="${hh}" loading="lazy" style="height:${hh}px">`}).join('');
+if($('#mq'))$('#mq').innerHTML=mqh+mqh;
+// full reel button: play the showreel full screen
+$('#fullReel')?.addEventListener('click',()=>{const v=$('#heroVid');try{v.play();(v.requestFullscreen?v.requestFullscreen():v.webkitEnterFullscreen&&v.webkitEnterFullscreen())}catch(e){}});
+// ---------- render: founding terms ----------
+$('#fmTerms').innerHTML=FM_TERMS.map(([k,v])=>`<li><b>${esc(k)}.</b> ${esc(v)}</li>`).join('');
+
+// ---------- render: vertical + photos ----------
+const VL=VERTICAL;
+$$('.vnote').forEach(n=>n.remove());
+// no vertical videos listed: show a "request the portfolio" panel instead of the grid
+if(!VL.length)$$('.vgrid').forEach(g=>{g.outerHTML=`<div class="askpf rv"><div><h3 class="x">Our vertical ad &amp; UGC portfolio <span class="it">is shared on request.</span></h3><p>Many of these ads are made for brands still running them, so we share the reel privately. Ask and we'll send it over.</p></div><div class="row"><a class="btn f" href="#contact" data-need="Performance / UGC content" data-msg="Please share your vertical ad / UGC portfolio.">Ask for the portfolio</a><a class="btn wa" data-wa href="#" target="_blank" rel="noopener">WhatsApp us</a></div></div>`});
+$$('.vgrid').forEach(g=>{g.innerHTML=VL.map((v,i)=>`<div class="vv" data-k="${i}" ${v.yt?`data-yt="${esc(v.yt)}"`:''} role="button" tabindex="0" aria-label="${esc(v.brand)} video">${v.yt?`<img src="https://i.ytimg.com/vi/${esc(v.yt)}/hqdefault.jpg" alt="" loading="lazy">`:`<video data-src="${esc(v.src)}" muted loop playsinline preload="none"></video>`}<span class="vs">${v.yt?'▶ Play':'Sound off'}</span><span class="vl">${esc(v.brand)}${v.fmt?' · '+esc(v.fmt):''}</span></div>`).join('')});
+$$('.pgrid').forEach(g=>{const L=PHOTOS[g.dataset.set]||[];if(!L.length){g.style.display='none';return}g.innerHTML=L.map((p,i)=>`<figure data-i="${i}" tabindex="0" role="button" aria-label="Open photo ${i+1}"><img src="${esc(p.src)}" alt="${esc(p.cap||g.dataset.set+' photograph '+(i+1))}" loading="lazy" decoding="async" onload="this.classList.add('ld')">${p.cap?`<figcaption>${esc(p.cap)}</figcaption>`:''}</figure>`).join('')});
+if(!PHOTOS_ARE_PLACEHOLDERS)$$('.phnote').forEach(n=>n.remove());
+
+// ---------- form chips ----------
+const ch=(id,n,arr,t)=>$('#'+id).innerHTML=arr.map(a=>`<label><input type="${t}" name="${n}" value="${esc(a)}"><span>${esc(a)}</span></label>`).join('');
+ch('need','need',['Brand film / commercial','Photography','Performance / UGC content','Complete D2C solution','Founding Member Plan','White-label production','Post-production','Something else'],'checkbox');
+ch('bud','bud',['Under ₹1L','₹1–3L','₹3–10L','₹10L+','Not sure yet'],'radio');
+ch('tim','tim',['As soon as possible','Within a month','1–3 months','Just exploring'],'radio');
+
+// ---------- WhatsApp (runs after all panels are rendered) ----------
+const waURL=WHATSAPP?`https://wa.me/${WHATSAPP.replace(/\D/g,'')}?text=${encodeURIComponent('Hi Himkar Productions, I would like to discuss a project.')}`:'';
+$$('[data-wa]').forEach(a=>{if(waURL)a.href=waURL;else a.remove()});
+if(!waURL)$$('[data-wa-item]').forEach(a=>a.remove());
+
+// ---------- intro word light ----------
+const ip=$('#introP');ip.innerHTML=ip.textContent.split(' ').map(w=>`<span class="wd">${esc(w)}</span>`).join(' ');const iw=[...ip.querySelectorAll('.wd')];
+
+// ---------- hero wordmark letters ----------
+const spl=(t,d)=>'<span class="ln">'+[...t].map((c,i)=>`<span class="ch" style="animation-delay:${d+i*.035}s">${c}</span>`).join('')+'</span>';
+if(!RM)$('#heroMark').innerHTML=spl('HIMKAR',.3)+' '+spl('PRODUCTIONS',.45);
+
+// ---------- reveals ----------
+const ioR=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ioR.unobserve(e.target)}}),{threshold:.12});
+const ioU=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll(':scope > .up').forEach(h=>h.classList.add('in'));ioU.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+function watch(){$$('.page.on .rv:not(.in),.page.on .tile:not(.in),.page.on .vis:not(.in)').forEach(el=>ioR.observe(el));$$('.page.on .up:not(.in)').forEach(h=>ioU.observe(h.parentElement));toneWatch()}
+
+// ---------- light/dark tone shift ----------
+let ioT,lit=new Set();
+function toneWatch(){ioT&&ioT.disconnect();lit.clear();document.documentElement.classList.remove('lt');
+  ioT=new IntersectionObserver(es=>{es.forEach(e=>{e.isIntersecting?lit.add(e.target):lit.delete(e.target)});document.documentElement.classList.toggle('lt',lit.size>0)},{rootMargin:'-48% 0px -48% 0px'});
+  $$('.page.on [data-tone=light]').forEach(s=>ioT.observe(s))}
+
+// ---------- vertical video playback ----------
+const ioV=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target.querySelector('video');if(!v)return;if(e.isIntersecting){if(!v.getAttribute('src'))v.src=v.dataset.src;if(!RM)v.play().catch(()=>{})}else v.pause()}),{rootMargin:'100px'});
+$$('.vv').forEach(x=>ioV.observe(x));
+const vvAct=c=>{if(c.dataset.yt){if(c.querySelector('iframe'))return;const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${c.dataset.yt}?autoplay=1&rel=0&playsinline=1`;f.allow='autoplay; encrypted-media; fullscreen';f.allowFullscreen=true;f.title='Video';c.appendChild(f);const s=c.querySelector('.vs');s&&s.remove();return}
+  const v=c.querySelector('video');if(!v)return;const turnOn=v.muted;$$('.vv video').forEach(o=>o.muted=true);$$('.vv .vs').forEach(s=>{if(s.textContent.startsWith('Sound'))s.textContent='Sound off'});
+  if(turnOn){v.muted=false;v.play().catch(()=>{});c.querySelector('.vs').textContent='Sound on'}};
+
+// ---------- theater (immersive film player) ----------
+const th=$('#theater');let tList='all',tI=0,lastFocus=null;
+function tShow(){const L=LISTS[tList];tI=(tI+L.length)%L.length;const f=L[tI];$('#tTitle').innerHTML=`<b>${esc(f.b)} — ${esc(f.t)}</b><span>${esc(f.c)} · ${tI+1} / ${L.length}</span>`;
+  const fr=$('#tFrame');fr.querySelector('iframe')?.remove();const ifr=document.createElement('iframe');ifr.src=`https://www.youtube-nocookie.com/embed/${f.yt}?autoplay=1&rel=0&playsinline=1&modestbranding=1`;ifr.title=f.b+' — '+f.t;ifr.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';ifr.allowFullscreen=true;fr.appendChild(ifr);
+  $('#tPrev').style.display=$('#tNext').style.display=L.length>1?'':'none'}
+function tOpen(list,i){lastFocus=document.activeElement;tList=list;tI=i;tShow();th.classList.add('on');document.body.style.overflow='hidden';$('#tClose').focus()}
+function tClose(){th.classList.remove('on');$('#tFrame').querySelector('iframe')?.remove();document.body.style.overflow='';lastFocus&&lastFocus.focus()}
+$('#tClose').onclick=tClose;$('#tPrev').onclick=()=>{tI--;tShow()};$('#tNext').onclick=()=>{tI++;tShow()};
+
+// ---------- lightbox ----------
+const lb=$('#lb');let lbSet='',lbI=0;
+const lbShow=()=>{const L=PHOTOS[lbSet];lbI=(lbI+L.length)%L.length;const p=L[lbI];lb.querySelector('img').src=p.src;lb.querySelector('img').alt=p.cap||'';lb.querySelector('.lt').textContent=(p.cap?p.cap+' · ':'')+(lbI+1)+' / '+L.length};
+function lbOpen(set,i){lastFocus=document.activeElement;lbSet=set;lbI=i;lbShow();lb.classList.add('on');document.body.style.overflow='hidden';lb.querySelector('.lc').focus()}
+function lbClose(){lb.classList.remove('on');document.body.style.overflow='';lastFocus&&lastFocus.focus()}
+lb.querySelector('.lc').onclick=lbClose;lb.querySelector('.lp').onclick=()=>{lbI--;lbShow()};lb.querySelector('.ln').onclick=()=>{lbI++;lbShow()};
+lb.addEventListener('click',e=>{if(e.target===lb)lbClose()});
+
+// ---------- global clicks & keys ----------
+document.addEventListener('click',e=>{
+  const t=e.target.closest('.tile');if(t){e.preventDefault();tOpen(t.dataset.list,+t.dataset.i);return}
+  const v=e.target.closest('.vv');if(v){vvAct(v);return}
+  const f=e.target.closest('.pgrid figure');if(f){lbOpen(f.parentElement.dataset.set,+f.dataset.i);return}
+  const jb=e.target.closest('.jump button');if(jb){$('#'+jb.dataset.to).scrollIntoView({behavior:RM?'auto':'smooth'});return}
+  const nd=e.target.closest('[data-need]');if(nd){$$('[name=need]').forEach(x=>x.checked=x.value===nd.dataset.need);$('#ms').value=nd.dataset.msg||''}
+  const sv=e.target.closest('.svr');if(sv){pendingSvc=sv.dataset.svc}
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Enter'||e.key===' '){const v=e.target.closest&&e.target.closest('.vv,.pgrid figure');if(v){e.preventDefault();v.click()}}
+  if(th.classList.contains('on')){if(e.key==='Escape')tClose();if(e.key==='ArrowRight'){tI++;tShow()}if(e.key==='ArrowLeft'){tI--;tShow()}return}
+  if(lb.classList.contains('on')){if(e.key==='Escape')lbClose();if(e.key==='ArrowRight'){lbI++;lbShow()}if(e.key==='ArrowLeft'){lbI--;lbShow()}return}
+  if(e.key==='Escape')setDr(false)});
+
+// ---------- reels feed ----------
+const FEED=[...PERF_FILMS,...ECOM_FILMS];let ioF;
+function drawFeed(){$('#feed').innerHTML=FEED.map((f,i)=>`<section class="ri"><div class="phn" data-yt="${f.yt}"><img src="${yth(f.yt)}" alt="" loading="lazy"></div><div class="inf"><h2 class="x">${esc(f.b)}</h2><span class="lab">${esc(f.c)} — ${esc(f.t)} · ${i+1} / ${FEED.length}</span></div></section>`).join('');
+  ioF&&ioF.disconnect();ioF=new IntersectionObserver(es=>es.forEach(e=>{const p=e.target;let fr=p.querySelector('iframe');
+    if(e.isIntersecting){if(!fr){fr=document.createElement('iframe');fr.src=`https://www.youtube-nocookie.com/embed/${p.dataset.yt}?autoplay=1&mute=1&loop=1&playlist=${p.dataset.yt}&rel=0&playsinline=1`;fr.allow='autoplay; encrypted-media; fullscreen';fr.allowFullscreen=true;fr.title='Video';p.appendChild(fr)}}else if(fr)fr.remove()}),{threshold:.6});
+  $$('#feed .phn').forEach(p=>ioF.observe(p))}
+
+// ---------- router ----------
+const PAGES=['home','work','services','studio','white-label','performance','d2c','founding-member','contact'];
+const NAMES={home:'Himkar',work:'Work',services:'Services',studio:'Studio','white-label':'White label',performance:'Performance',reels:'Ad reels',d2c:'D2C','founding-member':'Founders',contact:'Contact'};
+const TITLES={home:'Himkar Productions — Creative & production house, Gurgaon',work:'Work — Himkar Productions',services:'Services — Himkar Productions',studio:'Studio — Himkar Productions','white-label':'White-label production for agencies — Himkar Productions',performance:'Performance & UGC content — Himkar Productions',reels:'Ad reels — Himkar Productions',d2c:'Complete D2C solution — Himkar Productions','founding-member':'Founding Member Plan — Himkar Productions',contact:'Contact — Himkar Productions'};
+let first=true,cur='',pendingSvc='';
+function route(){
+  const raw=location.hash.slice(1);
+  if(raw==='packs'&&cur==='performance'){$('#packs').scrollIntoView({behavior:RM?'auto':'smooth'});return}
+  if(raw==='main')return;
+  const h=(raw==='packs'||raw==='reels')?'performance':PAGES.includes(raw)?raw:'home';
+  const show=()=>{
+    cur=h;$$('.page').forEach(p=>p.classList.toggle('on',p.id==='p-'+h));
+    $$('.menu a.nl').forEach(a=>a.classList.toggle('cur',a.getAttribute('href')==='#'+h));
+        document.title=TITLES[h];
+    const hv=$('#heroVid');h==='home'&&!RM?hv.play().catch(()=>{}):hv.pause();
+    scrollTo({top:0,behavior:'instant'});
+    if(raw==='packs')setTimeout(()=>$('#packs').scrollIntoView(),60);
+    if(h==='services'&&pendingSvc){const id='svc-'+pendingSvc;pendingSvc='';setTimeout(()=>$('#'+id)?.scrollIntoView(),60)}
+    watch();onScroll();setDr(false);
+  };
+  if(first||RM){first=false;show();return}
+  $('#curT').textContent=NAMES[h];const c=$('#curtain');c.classList.remove('go');void c.offsetWidth;c.classList.add('go');c.addEventListener('animationend',()=>c.classList.remove('go'),{once:true});setTimeout(show,430);
+}
+addEventListener('hashchange',route);
+$('#skip').onclick=e=>{e.preventDefault();const m=$('.page.on h1, .page.on h2');m&&(m.setAttribute('tabindex','-1'),m.focus())};
+$('#toTop').onclick=e=>{e.preventDefault();scrollTo({top:0,behavior:RM?'auto':'smooth'})};
+
+// ---------- nav + scroll effects ----------
+const nav=$('#nav');let lastY=0;
+function onScroll(){const y=scrollY,on=$('.page.on');const heroPage=on&&on.dataset.hero;
+  nav.classList.toggle('solid',y>40||!heroPage);
+  nav.classList.toggle('hide',y>innerHeight*.8&&y>lastY+4&&!$('#drawer').classList.contains('on'));if(y<lastY-4)nav.classList.remove('hide');lastY=y;
+  if(heroPage&&!RM){const q=Math.min(y/innerHeight,1);$('#hv').style.clipPath=`inset(${q*8}% ${q*5}% ${q*8}% ${q*5}% round ${q*24}px)`;const i=$('.hero .in');i.style.transform=`translateY(${-q*70}px)`;i.style.opacity=1-q*1.3}
+  if(heroPage){const r=ip.getBoundingClientRect(),k=(innerHeight*.85-r.top)/(r.height+innerHeight*.2),n=Math.floor(k*iw.length);iw.forEach((w,i)=>w.classList.toggle('on',i<n||RM))}}
+addEventListener('scroll',onScroll,{passive:true});
+
+// ---------- drawer ----------
+const dr=$('#drawer');function setDr(o){dr.classList.toggle('on',o);dr.setAttribute('aria-hidden',!o);$('#burger').setAttribute('aria-expanded',o);if(o)$('#cl').focus()}
+$('#burger').onclick=()=>setDr(true);$('#cl').onclick=()=>setDr(false);
+
+// ---------- cursor + magnetic buttons (desktop) ----------
+if(FINE&&!RM){const cu=$('#cur'),cl=$('#curL');let cx=-100,cy=-100,tx=-100,ty=-100;
+  addEventListener('mousemove',e=>{tx=e.clientX;ty=e.clientY;const t=e.target.closest('.tile,.vv,.pgrid figure,.sp');const l=e.target.closest('a,button,label');
+    if(t){cu.className='big';cl.textContent=t.classList.contains('tile')?'Play':t.classList.contains('vv')?'Sound':t.classList.contains('sp')?'Explore':'View'}else{cu.className=l?'lnk':'';cl.textContent=''}
+    const b=e.target.closest('.btn');$$('.btn.mg').forEach(x=>{if(x!==b){x.style.transform='';x.classList.remove('mg')}});
+    if(b&&!b.closest('#theater')){const r=b.getBoundingClientRect();b.classList.add('mg');b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.2}px,${(e.clientY-r.top-r.height/2)*.28}px)`}});
+  (function lp(){cx+=(tx-cx)*.2;cy+=(ty-cy)*.2;cu.style.transform=`translate(${cx}px,${cy}px)`;requestAnimationFrame(lp)})()}
+
+// ---------- form ----------
+const form=$('#form'),ok=$('#ok'),err=$('#err'),btn=$('#sendBtn');
+form.addEventListener('submit',async e=>{e.preventDefault();const v=id=>$('#'+id).value.trim();
+  if($('#hpf').value)return;
+  if(!v('nm')||!/^\S+@\S+\.\S+$/.test(v('em'))){err.textContent='Please add your name and a valid email address.';return}
+  err.textContent='';ok.classList.remove('on');
+  const need=$$('[name=need]:checked').map(x=>x.value).join(', ')||'—',bud=($('[name=bud]:checked')||{}).value||'—',tim=($('[name=tim]:checked')||{}).value||'—';
+  const data={name:v('nm'),email:v('em'),phone:v('ph')||'—',brand:v('br')||'—',website:v('ws')||'—',need,budget:bud,timeline:tim,message:v('ms')||'—'};
+  const subject='New enquiry — '+(v('br')||v('nm'));
+  btn.disabled=true;btn.textContent='Sending…';
+  try{
+    let res;
+    if(FORM_KEY){res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:FORM_KEY,subject,from_name:'Himkar Productions website',...data})});const d=await res.json();if(!d.success)throw new Error('rejected')}
+    else{res=await fetch('https://formsubmit.co/ajax/'+FORM_TO,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:subject,_template:'table',_captcha:'false',_replyto:data.email,...data})});const d=await res.json();if(!(d.success===true||d.success==='true'))throw new Error(d.message||'rejected')}
+    ok.innerHTML='<strong>Thank you — your enquiry has been sent.</strong><p>We\'ll get back to you soon. For anything urgent, write to rahul@himkarproductions.com.</p>';ok.classList.add('on');form.reset();
+  }catch(x){
+    const body=Object.entries(data).map(([k,val])=>k+': '+val).join('\n');
+    const mail='mailto:'+FORM_TO+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+    ok.innerHTML='<strong>We couldn\'t send this from the page.</strong><p>Nothing was sent. Please <a href="'+mail+'">email it to us</a> instead, or write to '+esc(FORM_TO)+'.</p>';ok.classList.add('on');
+  }finally{btn.disabled=false;btn.textContent='Send enquiry'}});
+
+route();
+}
+</script>
+</body>
+</html>
